@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Git Assignment – DevOps Micro Internship (#DMI)</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <h1>Week 3: Git & GitHub Assignment</h1>
+            <p class="cohort-line">
+                Part of <strong>DevOps Micro Internship (#DMIByPravinMishra)</strong> by
+                <a href="https://www.linkedin.com/in/pravin-mishra-aws-trainer/" target="_blank">Pravin Mishra</a>
+            </p>
+            <p class="playlist-line">
+                If you’d like to join cohort 3:
+                <a href="https://chat.whatsapp.com/LSQpMsW9suFAS54DKtLcgE" target="_blank">
+                    Join the WhatsApp community</a>
+            </p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Student Details -->
+        <section class="card student-info" aria-labelledby="student-details">
+            <h2 id="student-details">Student Details</h2>
+            <p><b>Your Full Name:</b> <span class="placeholder">[Emmanuel Adekiitan]</span></p>
+            <p><b>Your Group Number:</b> <span class="placeholder">[Group 3]</span></p>
+        </section>
+
+        <!-- Concepts Learned -->
+        <section class="card instructions" aria-labelledby="learning-summary">
+            <h2 id="learning-summary">Concepts I Learned this week  (Git & GitHub)</h2>
+
+            <p><b>Briefly explain the Git & GitHub concepts you’ve learned so far (like repository basics, status,
+                    staging, commits, history, branching, merging, etc.).</b></p>
+
+            <p>
+                ✦ Think of Git as a super-powered <b> "Undo" button <b> and a <b>time machine<b> for your code. 
+                While it can feel like learning a new language, he core concepts are actually quite logical once you see the "flow."
+                <br> <b>Git<b> is the tool that tracks changes on your local computer, 
+                while <b>GitHub<b> is a website that hosts those changes in the cloud so you can share them with others.
+
+                <br>✦ Also, think like a <b>DevOps/Cloud engineer</b> – sometimes applications fail, and while you may
+                not fix
+                the app code itself, you need to <b>look into code snippets, logs, or commit history</b> to understand
+                what went wrong.
+                <br>✦ For example: a wrong database connection string in code will show up in logs, and using Git
+                history you can
+                check <i>who changed it</i> and <i>when</i>.
+            </p>
+            
+            <p><b>My Task:</b></p>
+            <ul>
+                <li>To explain Git concepts in my own words (as if teaching someone new).</li>
+                <li>To connect at least one Git concept with a real-world debugging scenario.
+                    <small>(e.g., “If an application suddenly stops connecting to the database, I can use
+                        <code>git log</code> to
+                        see if someone recently changed the configuration file.”)</small>
+                </li>
+                <li>Write 8–10 lines in simple language, add screenshots if possible.</li>
+            </ul>
+
+            </p>
+            <li> <b>The Repository (The "Project Heart")<b> </li>
+             A Repository (or "repo") is simply a folder where Git is actively watching everything you do.
+            <br> * Local Repo: Lives on your computer.
+            <br> * Remote Repo: Lives on GitHub.
+            <li> <b>The Three Stages of Git<b> </li>
+            <br> Git doesn't just save everything automatically. You have to tell it what matters. Think of it like taking a professional photo:
+            <br> * Working Directory: Your "messy" desk where you’re currently editing files.
+            <br> * Staging Area (The "Index"): This is like a "prep area." You use git add to pick which changes you want to include in your next snapshot.
+            <br> * Commit: This is the actual snapshot. When you git commit, Git saves a permanent version of your files to the history.
+            <li> <b>Status & History<b> </li>
+            <br> * Status (git status): Your "Where am I?" command. It tells you which files are modified, which are staged, and what Git is ignoring.
+            <br> * History/Log (git log): The timeline. It shows you every commit ever made, who did it, and when.
+              It’s your trail of breadcrumbs if things go wrong.
+            </p>
+           
+            <p class="placeholder">[This week I learned the following Key Features of Git:
+           <br> <b> Version Control:<b> It keeps a detailed history of every change, allowing you to easily view, compare, 
+            and revert to any point in the project's past 
+           <br> <b> Distributed:<b> Unlike centralized systems, every developer has a full copy of the entire project history on their local machine. 
+            This allows for offline work and improved speed.
+           <br> <b> Main Branch:<b> The "official" version of your project (usually the one that works). 
+           <br> <b> Branching:<b> Creating a copy of the code to work on a new feature or fix a bug without touching the Main branch.
+            It makes it easy and safe to create isolated environments (branches) to develop new features 
+            or fix bugs without affecting the main codebase.
+           <img src="Git_branch.jpg" alt="Git branch analogy“ width="300" height="200">
+
+            Git uses a hierarchy for its configuration. If a setting is defined in multiple places, the most specific one <b>(Local)<b> wins. ]</p>
+
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        © 2025 DevOps for Beginners • <a href="https://www.linkedin.com/in/pravin-mishra-aws-trainer/"
+            target="_blank">Pravin Mishra</a>
+    </footer>
+</body>
+
+</html>
